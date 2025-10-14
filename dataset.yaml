@@ -1,0 +1,6 @@
+path: gs://helmes-ai-us-region/dataset
+train: images/train
+val: images/val
+
+nc: 2
+names: ['Helmet', 'No helmet']
